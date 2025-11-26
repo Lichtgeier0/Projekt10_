@@ -1,0 +1,15 @@
+# Python Kompilate
+__pycache__/
+*.py[cod]
+
+# Virtuelle Umgebung
+venv/
+
+# Umgebungsvariablen (API Keys!)
+.env
+
+# Mac Systemdateien
+.DS_Store
+
+# VS Code Einstellungen (optional)
+.vscode/
